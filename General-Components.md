@@ -1,4 +1,12 @@
 # Screen
+This component is the equivalent to [SafeAreaView](https://reactnative.dev/docs/safeareaview) except it's customized to work for both Android and iOS
+
+**Example**
+```jsx
+<Screen>
+    <Text>Hello World</Text>
+</Screen>
+```
 # AppButton
 # AppTextInput
 # KeyboardView
