@@ -10,3 +10,4 @@ This component is the equivalent to [SafeAreaView](https://reactnative.dev/docs/
 # AppButton
 # AppTextInput
 # KeyboardView
+# IconButton
