@@ -15,5 +15,20 @@ The Form wrapper used to apply formik to its children. All form components must 
 **Author**: Jun Qi Li
 
 # AppFormField
+The input text field of the form. All props are inherited from [TextInput](https://reactnative.dev/docs/textinput).
+
+**Example**
+```jsx
+<AppFormField 
+    autoCapitalize="none"
+    autoCorrect={false}
+    icon="email"
+    keyboardType="email-address"
+    name="email"
+    placeholder="Email Address"  
+    textContentType="emailAddress" 
+/>
+```
+
 # ErrorMessage
 # SubmitButton
