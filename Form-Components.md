@@ -19,15 +19,17 @@ The input text field of the form. All props are inherited from [TextInput](https
 
 **Example**
 ```jsx
-<AppFormField 
-    autoCapitalize="none"
-    autoCorrect={false}
-    icon="email"
-    keyboardType="email-address"
-    name="email"
-    placeholder="Email Address"  
-    textContentType="emailAddress" 
-/>
+<AppForm>
+    <AppFormField 
+        autoCapitalize="none"
+        autoCorrect={false}
+        icon="email"
+        keyboardType="email-address"
+        name="email"
+        placeholder="Email Address"  
+        textContentType="emailAddress" 
+    />
+</AppForm>
 ```
 
 # ErrorMessage
