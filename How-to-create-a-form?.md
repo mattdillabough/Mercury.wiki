@@ -39,7 +39,7 @@ Placing your input components inside AppForm. AppFormField is a modified TextInp
 ```jsx
 <AppForm
     initialValues={{
-        myVariable: '',  //variables where user input is stored
+        myVariable: '', 
         myOtherVariable: ''
     }}
     onSubmit={values => console.log(values)} // replace with your own function for dealing with the form on submission.
