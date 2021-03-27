@@ -11,4 +11,4 @@ This component is the equivalent to [SafeAreaView](https://reactnative.dev/docs/
 # AppTextInput
 # KeyboardView
 # IconButton
-A component which displays an icon but functions as a button.
+A component which displays an icon but functions as a button. Uses Ionicon for icons from https://icons.expo.fyi/
