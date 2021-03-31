@@ -3,6 +3,8 @@ Create a validation schema with [Yup](https://github.com/jquense/yup). Should be
 
 **Example**
 ```js
+import * as Yup from 'yup';
+
 const validationSchema = Yup.object().shape({
     email: Yup.string()
         .required()
