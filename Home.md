@@ -1,1 +1,1 @@
-Welcome to the electric-eagles wiki!
+Welcome to the Mercury wiki!
