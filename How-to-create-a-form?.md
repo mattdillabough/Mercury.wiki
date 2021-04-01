@@ -6,14 +6,12 @@ Create a validation schema with [Yup](https://github.com/jquense/yup). Should be
 import * as Yup from 'yup';
 
 const validationSchema = Yup.object().shape({
-    email: Yup.string()
+    myVariable: Yup.string()
+        .required()           // Apply according to your needs, read Yup docs for more info
+        .label("myVariable"), //
+    myOtherVariable: Yup.string()
         .required()
-        .email()
-        .label("Email"),
-    password: Yup.string()
-        .required()
-        .min(6)
-        .label("Password"),
+        .label("myOtherVariable"),
 });
 ```
 
