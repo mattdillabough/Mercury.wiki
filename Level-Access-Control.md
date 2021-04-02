@@ -4,7 +4,7 @@
 # Level 2
 + Everything from Level 1
 + Create an event
-+ Edit an event
++ Edit an event (Only available to creator of event)
 
 # Level 3
 + Everything from Level 2
