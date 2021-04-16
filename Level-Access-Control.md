@@ -1,3 +1,5 @@
+All levels are subject to change.
+
 # Level 1
 + View events
 
