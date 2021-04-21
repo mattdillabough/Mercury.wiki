@@ -12,7 +12,7 @@ A clickable container button.
 
 **Example**
 
-https://snack.expo.io/BLFhVdTGM
+https://snack.expo.io/C93PjmhFy
 
 # AppTextInput
 # KeyboardView
