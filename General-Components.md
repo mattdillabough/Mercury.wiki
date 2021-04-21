@@ -8,6 +8,10 @@ This component is the equivalent to [SafeAreaView](https://reactnative.dev/docs/
 </Screen>
 ```
 # AppButton
+A clickable container button.
+**Example**
+https://snack.expo.io/BLFhVdTGM
+
 # AppTextInput
 # KeyboardView
 # IconButton
