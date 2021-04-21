@@ -12,3 +12,5 @@ This component is the equivalent to [SafeAreaView](https://reactnative.dev/docs/
 # KeyboardView
 # IconButton
 A component which displays an icon but functions as a button. Uses Ionicon for icons from https://icons.expo.fyi/
+# EventCard
+# SettingCard
