@@ -10,7 +10,7 @@ import { Screen } from './components'; // Custom libraries/functions/components
 import colors from '/PATH/utils/colors.js';
 ```
 
-**When creating new components, remember to export them in the /components/index.js**
+**When creating new components, remember to export them in the src/components/index.js**
 ```js
 export { default as Screen } from './Screen';
 ```
