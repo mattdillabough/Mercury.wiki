@@ -17,11 +17,11 @@ const data = [
 ## Step 3
 Navigate to 'ProfileTabScreen.js' and do the following;
 
-# a. import the PasswordScreen file
+### a. import the PasswordScreen file
 ```js
  import PasswordScreen from "../settings/PasswordScreen"
 ```
-# b. add the PasswordScreen onto the Stack.Navigator
+### b. add the PasswordScreen onto the Stack.Navigator
 ```js
  <Stack.Navigator headerMode="float" initialRouteName="Applications">
       <Stack.Screen name="Profile" component={ProfileScreen} options={{headerShown: false}}/>
