@@ -1,11 +1,11 @@
 For illustration purposes, we are going to add 'PasswordChange' setting as new settings.
 
 ## Step 1
-Build your 'PasswordScreen' file inside the 'settings' folder, which is located inside the 'screens' folder.
+Build your 'PasswordScreen.js' file inside the 'screens/settings' folder.
 
 ## Step 2
-Go to 'SettingScreen.js' file and add the following {key, value} to 'data' variable.
-
+Go to 'SettingScreen.js' file and add the following {key, value} to 'data' array.
+The words in 'value' must match with the 'name' in the 'ProfileTabScreen.js' file.
 **Example**
 ```js
 const data = [
