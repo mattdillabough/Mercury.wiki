@@ -5,6 +5,7 @@ Build your 'PasswordScreen.js' file inside the 'screens/settings' folder.
 
 ## Step 2
 Go to 'SettingScreen.js' file and add the following {key, value} to 'data' array.
+
 The words in 'value' must match with the 'name' in the 'ProfileTabScreen.js' file.
 
 **Example**
