@@ -1,1 +1,7 @@
-Welcome to the Mercury wiki!
+# Welcome to the Mercury wiki! #
+
+
+
+
+
+# Resources #
