@@ -19,4 +19,6 @@ https://snack.expo.io/C93PjmhFy
 # IconButton
 A component which displays an icon but functions as a button. Uses Ionicon for icons from https://icons.expo.fyi/
 # EventCard
+This component displays each event in the flatlist. 
 # SettingCard
+This component displays all options in the settings screen.
