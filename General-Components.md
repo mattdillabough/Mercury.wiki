@@ -15,6 +15,8 @@ A clickable container button.
 https://snack.expo.io/C93PjmhFy
 
 # AppTextInput
+User input field with optional icon on the left side. 
+https://snack.expo.io/@junqili259/1bad13
 
 # KeyboardView
 Component that handles the screen where keyboard is used depending on platform(Android/iOS). Auto padding for screen on ios 
