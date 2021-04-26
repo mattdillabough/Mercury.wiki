@@ -16,6 +16,8 @@ https://snack.expo.io/C93PjmhFy
 
 # AppTextInput
 User input field with optional icon on the left side. 
+
+**Example**
 https://snack.expo.io/@junqili259/1bad13
 
 # KeyboardView
