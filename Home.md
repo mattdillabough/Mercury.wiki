@@ -22,8 +22,6 @@
  
 [Expo & Firebase](https://docs.expo.io/guides/using-firebase/) 
 
-[Expo Image Picker](https://docs.expo.io/versions/latest/sdk/imagepicker/)
-
 
 You may also choose any topic you like from the right sidebar...
 
