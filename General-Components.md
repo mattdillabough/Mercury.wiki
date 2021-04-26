@@ -15,7 +15,9 @@ A clickable container button.
 https://snack.expo.io/C93PjmhFy
 
 # AppTextInput
+
 # KeyboardView
+Component that handles the screen where keyboard is used depending on platform(Android/iOS). Auto padding for screen on ios 
 # IconButton
 A component which displays an icon but functions as a button. Uses Ionicon for icons from https://icons.expo.fyi/
 # EventCard
